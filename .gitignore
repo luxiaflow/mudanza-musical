@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+backups/
+reports/
+.env
+*.log
+*.db
+*.db-*
+.key
