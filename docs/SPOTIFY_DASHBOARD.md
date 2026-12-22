@@ -19,7 +19,7 @@ Desde 2026, Spotify exige que **el dueño de la app tenga Premium** para que fun
 
 ## 2. Copiar el Client ID
 
-En la app → **Settings** → copia el **Client ID** (32 caracteres) y pégalo en el asistente de Spotify Transfer.
+En la app → **Settings** → copia el **Client ID** (32 caracteres) y pégalo en el asistente de Mudanza Musical.
 
 No copies el **Client secret**: esta app usa PKCE y no lo necesita. Así no hay secretos guardados en tu equipo.
 
@@ -33,7 +33,7 @@ Las apps en modo desarrollo solo funcionan con usuarios autorizados (máximo 5).
 
 Si falta este paso, Spotify responde **403 Forbidden** y la app te lo indicará.
 
-## 4. Conectar las cuentas en Spotify Transfer
+## 4. Conectar las cuentas en Mudanza Musical
 
 1. En **Cuentas**, pulsa **Conectar con Spotify** en *Origen* e inicia sesión con la cuenta gratuita.
 2. Antes de conectar el *Destino*, cierra la sesión de Spotify en el navegador (<https://accounts.spotify.com/logout>) o abre `http://127.0.0.1:8888` en una **ventana privada**.

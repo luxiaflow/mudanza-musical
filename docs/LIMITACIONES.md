@@ -29,4 +29,4 @@ Las condiciones para desarrolladores de Spotify piden no crear bases de datos de
 
 - Una sola transferencia a la vez.
 - Los tokens se cifran con una clave guardada en `data/.key`. Protege frente a compartir accidentalmente la base de datos, no frente a alguien con acceso total a tu usuario de Windows.
-- La transferencia real con cuentas reales **no se ha validado todavía** (requiere tu inicio de sesión). Todo el comportamiento está probado contra un Spotify simulado que reproduce los endpoints documentados.
+- Con cuentas reales se ha validado con unas 340 canciones por transferencia. Los volúmenes mayores (hasta 10,000) solo están probados contra un Spotify simulado.

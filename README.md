@@ -1,6 +1,8 @@
-# Spotify Transfer
+# Mudanza Musical
 
 Aplicación **local y privada** para copiar tu biblioteca de una cuenta de Spotify a otra cuenta tuya (por ejemplo, de una cuenta gratuita a una Premium).
+
+![Pantalla para elegir qué transferir, con datos simulados](docs/capturas/04-transferir.png)
 
 > Herramienta personal **no oficial**. No está afiliada a Spotify AB. Usa únicamente la Web API oficial. No descarga audio ni evade restricciones.
 
@@ -29,6 +31,13 @@ Además:
 - Windows 11.
 - [Node.js](https://nodejs.org) **22.13 o superior** (instala la versión LTS).
 - Una app gratuita en [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), creada con tu cuenta **Premium**. Instrucciones paso a paso: [docs/SPOTIFY_DASHBOARD.md](docs/SPOTIFY_DASHBOARD.md).
+
+## Descargar
+
+- **Sin Git:** botón verde **Code** → **Download ZIP**, y descomprime la carpeta.
+- **Con Git:** `git clone https://github.com/luxiaflow/mudanza-musical.git`
+
+Cada persona crea su propia app en Spotify y usa su propio Client ID. No compartas el tuyo ni la carpeta `data/`.
 
 ## Uso rápido
 
@@ -65,6 +74,14 @@ npm run dev:server # backend con recarga (puerto 8888)
 npm run dev:web    # frontend con recarga (puerto 5173, proxy a 8888)
 npx tsx server/test/demo-server.ts   # demo con datos SIMULADOS en :8899 (nombres "PRUEBA ...")
 ```
+
+## Estado
+
+Probada con 40 pruebas automatizadas (Spotify simulado, hasta 10,000 canciones) y con tres transferencias reales de unas 340 canciones cada una. Se ofrece sin garantía.
+
+## Licencia
+
+[MIT](LICENSE).
 
 ## Documentación
 

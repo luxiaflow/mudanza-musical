@@ -44,7 +44,7 @@ export function reportHtml(r: ReturnType<typeof buildReport>) {
 table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #333;padding:6px 8px;text-align:left;font-size:14px}
 th{background:#1f1f1f}.ok{color:#1ed760}.bad{color:#f3727f}small{color:#aaa}</style>
 <h1>Reporte de transferencia</h1>
-<p><small>Spotify Transfer (no oficial) · generado ${esc(r.generated_at)}</small></p>
+<p><small>Mudanza Musical (no oficial) · generado ${esc(r.generated_at)}</small></p>
 <p>Trabajo <b>${esc(r.job.id)}</b> · ${r.job.dry_run ? 'SIMULACIÓN (sin escrituras)' : 'Transferencia real'} · Estado: <b>${esc(STATUS_ES[r.job.status] ?? r.job.status)}</b></p>
 ${r.job.error ? `<p class="bad">${esc(r.job.error)}</p>` : ''}
 <p>Total: ${r.counters.total} · Hechos: ${r.counters.done} · Omitidos: ${r.counters.skipped} · Errores: ${r.counters.errors}</p>

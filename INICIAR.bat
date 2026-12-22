@@ -1,13 +1,13 @@
 @echo off
 setlocal
 rem ============================================================
-rem  Spotify Transfer - inicio en Windows
+rem  Mudanza Musical - inicio en Windows
 rem  1) Comprueba Node.js  2) Instala dependencias la primera vez
 rem  3) Compila si hace falta  4) Abre el navegador e inicia
 rem ============================================================
 chcp 65001 >nul
 cd /d "%~dp0"
-title Spotify Transfer
+title Mudanza Musical
 
 where node >nul 2>nul
 if errorlevel 1 (

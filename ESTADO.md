@@ -1,8 +1,8 @@
 # Estado del proyecto
 
-Actualizado: 7-dic-2026.
+Actualizado: 22-dic-2026.
 
-**Resumen:** desarrollo terminado y probado con un Spotify simulado. **La transferencia real está pendiente de validación** porque requiere que inicies sesión con tus cuentas.
+**Resumen:** desarrollo terminado y probado con un Spotify simulado. **Validado también con tres transferencias reales** (7, 13 y 21 de diciembre de 2026): unas 340 canciones cada una, sin errores y con la verificación correcta.
 
 ## Completadas ✅
 
@@ -24,17 +24,17 @@ Actualizado: 7-dic-2026.
 
 | Elemento | Motivo |
 |---|---|
-| Artistas seguidos | Implementado e intentado, pero la documentación actual no lista URIs de artista para `PUT /me/library`. Se confirma con tu primera transferencia real. |
+| Artistas seguidos | Funcionó en las tres transferencias reales, pero la documentación actual no lista URIs de artista para `PUT /me/library`, así que Spotify podría retirarlo. |
 | Orden de “Me gusta” | Exacto solo en modo “Orden exacto” (más lento). En modo rápido, aproximado por bloques de 40. |
 | INICIAR.bat | Escrito para Windows 11 pero no ejecutado en Windows (el desarrollo se hizo en Linux). |
 
 ## Pendientes ⏳
 
-- Primera transferencia real con tus cuentas (sigue “Uso rápido” en el README).
+- Transferencia real de una biblioteca de más de 500 canciones (solo probada en simulación).
 
 ## Bloqueadas ⛔
 
-- Ninguna técnica. La validación real depende solo de tu inicio de sesión en Spotify (no se puede automatizar ni se debe).
+- Ninguna.
 
 ## Ideas para después (no pedidas)
 

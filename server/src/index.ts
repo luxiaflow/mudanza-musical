@@ -17,7 +17,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const app = createApp({ db, accounts, engine, backupDir: BACKUP_DIR, webDir: path.resolve(here, '../web') });
 
 const server = app.listen(PORT, HOST, () => {
-  console.log(`\n  Spotify Transfer listo en http://${HOST}:${PORT}\n  (Solo accesible desde este equipo. Cierra esta ventana para detenerlo.)\n`);
+  console.log(`\n  Mudanza Musical listo en http://${HOST}:${PORT}\n  (Solo accesible desde este equipo. Cierra esta ventana para detenerlo.)\n`);
 });
 server.on('error', (e: NodeJS.ErrnoException) => {
   console.error(e.code === 'EADDRINUSE' ? `El puerto ${PORT} ya está en uso. Cierra la otra instancia o cambia PORT en .env.` : e.message);

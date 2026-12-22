@@ -79,8 +79,8 @@ export function App() {
         <div className="brand">
           <span className="logo" aria-hidden>⇄</span>
           <div>
-            <strong>Spotify Transfer</strong>
-            <small>Herramienta personal · no oficial</small>
+            <strong>Mudanza Musical</strong>
+            <small>Para cuentas de Spotify · no oficial</small>
           </div>
         </div>
         <nav aria-label="Secciones">
